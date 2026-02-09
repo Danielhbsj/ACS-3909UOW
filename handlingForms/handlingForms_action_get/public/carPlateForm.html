@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- feedbackForm.html -->
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>Car Plate Renewal</title>
+	</head>
+	<body>
+		<main class="Feedback">
+			<h4>Feedback Form ... Let Us Know What You Think</h4>
+			<form
+				id="contactForm"
+				action="/submit-feedback"
+				method="get"
+				enctype="application/x-www-form-urlencoded"
+			>
+				<label for="name">Name:</label><br />
+
+				<input type="text" id="name" name="name" required /><br />
+
+				<label for="email">Email:</label><br />
+				<input type="email" id="email" name="email" required /><br />
+
+				<label for="plate-number">Car Plate Number:</label><br />
+				<input
+					type="text"
+					id="plateNumber"
+					name="plateNumber"
+					pattern="[A-Za-z0-9]{1,8}"
+					title="Up to 8 alphanumeric characters."
+					required
+				/><br />
+
+				<input type="submit" value="Submit" />
+			</form>
+		</main>
+	</body>
+</html>

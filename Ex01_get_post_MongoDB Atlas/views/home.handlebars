@@ -1,0 +1,9 @@
+<h1>List all content in database</h1>
+{{#each students}}
+    <h3>{{name}}</h3>
+    <p>
+        Student number: {{snum}}<br />
+        Final mark: <a href="/changeValue?snum={{snum}}&prop=mark">{{finalPercentage}}%</a><br />
+        Final grade: <a href="/changeValue?snum={{snum}}&prop=grade">{{finalGrade}}</a><br />
+    </p>
+{{/each}}

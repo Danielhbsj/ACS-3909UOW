@@ -1,0 +1,10 @@
+    <h2>Our Tours</h2>
+    <ul>
+      {{#each tours}}
+        <li>{{name}} - {{price}}</li>
+      {{/each}}
+    </ul>
+
+    {{#unless currencies}}
+      <p>All prices are in {{currency.name}}.</p>
+    {{/unless}}

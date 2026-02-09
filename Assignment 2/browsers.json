@@ -1,0 +1,50 @@
+[
+  {
+    "title": "First-Browser",
+    "year": 1990,
+    "description": "The first web browser, WorldWideWeb (later renamed Nexus), was created by Tim Berners-Lee in 1990. It allowed users to view and navigate web pages, marking the beginning of the World Wide Web.",
+    "image": "first-browser.jpg"
+  },
+  {
+    "title": "Mosaic",
+    "year": 1993,
+    "description": "Mosaic, developed by Marc Andreessen and Eric Bina at the National Center for Supercomputing Applications (NCSA), was the first browser to popularize the use of images inline with text, revolutionizing web design and making the web more accessible to the general public.",
+    "image": "mosaic.jpg"
+  },
+  {
+    "title": "Netscape-Navigator",
+    "year": 1994,
+    "description": "Netscape Navigator, released by Netscape Communications Corporation, became the dominant browser in the 1990s. It introduced many features like cookies and JavaScript, which are still fundamental to web development today.",
+    "image": "netscape.jpg"
+  },
+  {
+    "title": "Internet-Explorer",
+    "year": 1995,
+    "description": "Internet Explorer (IE) was launched by Microsoft as part of the Windows operating system. It quickly gained popularity and became the most widely used browser in the late 1990s and early 2000s, sparking the 'Browser Wars' with Netscape.",
+    "image": "internet-explorer.jpg"
+  },
+  {
+    "title": "Firefox",
+    "year": 2004,
+    "description": "Mozilla Firefox, developed by the Mozilla Foundation, emerged as a strong competitor to Internet Explorer. It was praised for its speed, security, and support for open web standards, helping to break IE's dominance.",
+    "image": "firefox.jpg"
+  },
+  {
+    "title": "Chrome",
+    "year": 2008,
+    "description": "Google Chrome was released by Google and quickly became the most popular browser due to its fast performance, minimalist design, and robust developer tools. It introduced the V8 JavaScript engine, which significantly improved web application performance.",
+    "image": "chrome.jpg"
+  },
+  {
+    "title": "Mobile-Browsers",
+    "year": 2010,
+    "description": "With the rise of smartphones, mobile browsers like Safari on iOS and Chrome on Android became essential. These browsers were optimized for touchscreens and mobile data, enabling users to browse the web on the go.",
+    "image": "mobile-browsers.jpg"
+  },
+  {
+    "title": "Modern-Browsers",
+    "year": "Today",
+    "description": "Modern browsers like Chrome, Firefox, Safari, and Edge continue to evolve, offering features like tabbed browsing, extensions, privacy modes, and support for advanced web technologies like WebAssembly and Progressive Web Apps (PWAs).",
+    "image": "modern-browsers.jpg"
+  }
+]

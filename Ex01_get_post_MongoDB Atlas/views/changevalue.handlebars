@@ -1,0 +1,8 @@
+<h1>Change Grade Form</h1>
+<b>Student:</b> {{name}}<br/>
+<b>Student number:</b> {{snum}}<br /><br />
+<form action="/process?snum={{snum}}&prop={{prop}}" method="POST">
+    New {{prop}}: <br />
+    <input type="text"  name="newValue"><br />
+    <button type="submit">Change</button>
+</form>

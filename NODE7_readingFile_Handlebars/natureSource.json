@@ -1,0 +1,45 @@
+{
+  "Natural-1":{
+  "English-Name": "Indian Gum",
+  "Botanical-Name": "Acacia Arabica Willd Pennel",
+  "Possible-Uses": [
+    "Ringworm",
+    " Dysentery",
+    " Wounds"
+  ],
+  "next": "Natural-2"
+},
+"Natural-2": {
+  "English-Name": "Garlic",
+  "Botanical-Name": "Allium sativum Pennel",
+  "Possible-Uses": [
+    "Cough",
+    " Asthma",
+    " Bronchitis"
+  ],
+  "url": "https://www.thespruce.com/thmb/T9JAJc1f7ckUQNKHhiU_ETQuQs8=/941x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/companion-plants-for-garlic-2540042-01-e17e8252f0b14fd1846e788fa2526c2e.jpg",
+  "next": "Natural-3"
+},
+"Natural-3":{
+  "English-Name": "Holy Basil",
+  "Botanical-Name": "Ocimum sactum Linn Pennel",
+  "Possible-Uses": [
+    "Indigestion",
+    " Heart Diseases",
+    " Respiratory Diseases"
+  ],
+  "url":"https://cdn.shortpixel.ai/spai/w_976+q_lossy+ret_img+to_webp/https://www.yourindoorherbs.com/wp-content/uploads/2019/08/holybasil.jpg",
+  "next": "Natural-4"
+},
+"Natural-4":{
+  "English-Name": "Sage leaf alangium",
+  "Botanical-Name": "Alangium salvifolium Pennel",
+  "Possible-Uses": [
+    "Snakebite",
+    " Scorpion Bite",
+    " Dog Bite"
+  ],
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Sage-Leaved_Alangium_01.JPG/1200px-Sage-Leaved_Alangium_01.JPG?20150809124005",
+  "next": "Natural-1"
+}
+}

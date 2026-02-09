@@ -1,0 +1,17 @@
+        <section>
+      <h1>Welcome to Travel Agency Co.</h1>
+      <p>
+        Your gateway to unforgettable adventures! Whether you're looking for breathtaking landscapes, vibrant cities, or cultural experiences, we’ve got you covered. Explore our featured tours below or check out our <a href="/tours">full list of destinations</a>.
+      </p>
+    </section>
+    
+    <h2>Featured Tours</h2>
+    <ul>
+      {{#each tours}}
+        <li>{{name}} - {{price}}</li>
+      {{/each}}
+    </ul>
+
+    {{#unless currencies}}
+      <p>All prices are in {{currency.name}}.</p>
+    {{/unless}}

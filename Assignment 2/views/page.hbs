@@ -1,0 +1,14 @@
+<p><h2>{{title}} {{date}}</h2></p>
+<p>{{description}}</p>
+<hr/>
+<img src="{{image}}" alt="{{title}}">
+<br/>
+
+{{#if nextTitle}}
+  <!-- Show Next button only if nextTitle exists (there is a next item) -->
+  <a href="/{{nextTitle}}">Next</a>
+{{else}}
+  <!-- Optionally, you can redirect back to the first browser after the last one -->
+  <a href="/First-Browser">Next</a>
+{{/if}}
+

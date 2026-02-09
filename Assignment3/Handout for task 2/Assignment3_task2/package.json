@@ -1,0 +1,22 @@
+{
+    "name": "l08e03_sesssionexample",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "body-parser": "^1.20.3",
+        "cookie-parser": "^1.4.7",
+        "dotenv": "^16.4.7",
+        "express": "^4.21.2",
+        "express-handlebars": "^6.0.3",
+        "express-session": "^1.17.2",
+        "init": "^0.1.2",
+        "md5": "^2.2.1",
+        "mongoose": "^5.0.9"
+    }
+}

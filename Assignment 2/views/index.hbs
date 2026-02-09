@@ -1,0 +1,27 @@
+<style>
+    body {
+      {{#if (queryone que que2)}}
+        background-color: {{input}};
+      {{/if}}
+      {{#if (queryone que3 que2)}}
+        background-color: {{color}};
+      {{/if}}
+      {{#if (queryone que2 que4)}}
+        background-color: {{color}};
+      {{else}}
+        background-color: {{color}};
+      {{/if}}
+
+    }
+</style>
+<form action="/" method="get">
+  <label for="input">Enter Color:</label>
+  <input type="text" name="color" id="input" placeholder="eg.Red,Blue...">
+  <label for="random">Or Select Random:</label>
+  <select name="random" id="random">
+    <option value="">Select Option</option>
+    <option value="Random">Random</option>
+  </select> 
+  <button type="submit">Submit</button>
+</form>
+

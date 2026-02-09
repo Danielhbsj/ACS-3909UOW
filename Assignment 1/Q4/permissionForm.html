@@ -1,0 +1,88 @@
+<!DOCTYPE html><html><head><title>University of Winnipeg Registration Permission Form</title>
+<style>body {font-family: Arial, sans-serif;max-width: 800px;margin: 20px auto;padding: 20px;}.header {text-align: center;margin-bottom: 30px;}.student-info {margin-bottom: 30px;}.input-field {width: 100%;margin-bottom: 15px;}.input-field input {width: 100%;padding: 8px;margin-top: 5px;}.sections-container {display: flex;justify-content: space-between;margin: 20px 0;}.section {width: 48%;background-color: #f9f9f9;padding: 15px;border-radius: 5px;border: 1px solid #ddd;}.section h3 {text-align: center;padding-bottom: 10px;border-bottom: 2px solid #333;margin-bottom: 20px;}.checkbox-item {display: flex;align-items: flex-start;margin-bottom: 15px;padding: 5px;}.checkbox-item input[type="checkbox"] {margin-top: 3px;margin-right: 10px;}.authorization {margin-top: 30px;border-top: 1px solid #ccc;padding-top: 20px;}.signature-date {display: flex;justify-content: space-between;margin-top: 20px;}.signature-date div {width: 45%;}</style>
+</head><body>
+  <form id="permissionForm" onsubmit="permissionFormValidate()" action="/process-form" method="post" enctype="application/x-www-form-urlencoded">
+    <div class="header"><h1>UNIVERSITY OF WINNIPEG</h1><h2>REGISTRATION PERMISSION FORM</h2></div>    <div class="student-info">  
+        <h3>Student Information:</h3>  
+        <div class="input-field">  
+            <label for="studentName">Full Name:</label>  
+            <input type="text" id="studentName" name="studentName" value="Daniel Obinna Okoro">  
+        </div>  
+        <div class="input-field">  
+            <label for="studentNumber">Student Number:</label>  
+            <input type="text" id="studentNumber" name="studentNumber" value="3125008">  
+        </div>  
+        <div class="input-field">  
+            <label for="courseSection">Course Section Number:</label>  
+            <input type="text" id="courseSection" name="courseSection" value="ACS 3909-002">  
+        </div>  
+    </div>
+
+    <div class="sections-container">  
+        <!-- Waivers Section -->  
+        <div class="section">  
+            <h3>Waivers</h3>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="prerequisite" name="prerequisite" >  
+                <label for="prerequisite">Prerequisite Waiver</label>  
+            </div>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="corequisite" name="corequisite">  
+                <label for="corequisite">Corequisite Waiver</label>  
+            </div>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="timeConflict" name="timeConflict">  
+                <label for="timeConflict">Time Conflict Waiver</label>  
+            </div>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="restriction" name="restriction">  
+                <label for="restriction">Section Restriction Rule Waiver</label>  
+            </div>  
+        </div>
+
+        <!-- Permissions Section -->  
+        <div class="section">  
+            <h3>Permissions</h3>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="audit" name="audit">  
+                <label for="audit">Permission to Audit Course Section</label>  
+            </div>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="facultyConsent" name="facultyConsent">  
+                <label for="facultyConsent">Faculty Consent/Student Petition</label>  
+            </div>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="waitlist" name="waitlist">  
+                <label for="waitlist">Register Off Waitlist</label>  
+            </div>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="late" name="late">  
+                <label for="late">Register Late (After Add/Drop)</label>  
+            </div>  
+            <div class="checkbox-item">  
+                <input type="checkbox" id="capacity" name="capacity">  
+                <label for="capacity">Registration Over Capacity</label>  
+            </div>  
+        </div>  
+    </div>
+
+    <div class="authorization">  
+        <h3>Authorization:</h3>  
+        <div class="signature-date">  
+            <div class="input-field">  
+                <label for="signature">Professor's Signature:</label>  
+                <input type="text" id="signature" name="signature" value="Dr. Al Mtawa">  
+            </div>  
+            <div class="input-field">  
+                <label for="date">Date:</label>  
+                <input type="date" id="date" name="date" value="2025-01-01">  
+            </div>  
+        </div>  
+    </div>
+
+     <div class="button-container">
+
+        <button type="submit" class="submit-button">Submit Registration Form</button>
+
+    </div> 
+</form>  </body></htm>

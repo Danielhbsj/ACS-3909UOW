@@ -1,0 +1,23 @@
+
+
+    <div class='nature'>
+        <h2> English Name: {{English-Name}}</h2>
+        <h2> Botanical Name: {{Botanical-Name}}</h2>
+        <h2> Possible Uses:</h2>
+        <ul>
+        {{#each Possible-Uses}}
+          <li>{{this}}</li>
+        {{/each}}
+        </ul>
+
+        {{#if url}}
+          <a href="{{url}}">
+            <img src="{{url}}" alt="{{English-Name}}">
+          </a>
+        {{/if}}
+        <a class='next' href="/?naturalDrug={{next}}"><h3><strong>Next</strong></h3></a>
+    </div>
+
+
+
+
